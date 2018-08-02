@@ -26,6 +26,7 @@ cd socr
 Use to install all the necessary requirements and to compile.
 
 ```
-python3 setup.py build_ext --inplace
 python3 setup.py install_requirements
+python3 setup.py install_externals
+python3 setup.py build_ext --inplace
 ```
