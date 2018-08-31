@@ -1,10 +1,3 @@
-# Linux
-## Install GCC/G++ Version 5
-
-```
-apt install gcc-5 g++-5
-```
-
 ## Install Anaconda
 
 ```
@@ -26,7 +19,5 @@ cd socr
 Use to install all the necessary requirements and to compile.
 
 ```
-python3 setup.py install_requirements
-python3 setup.py install_externals
 python3 setup.py build_ext --inplace
 ```
